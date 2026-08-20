@@ -1,0 +1,72 @@
+@font-face {
+  font-family: "RomanDisplay";
+  src: url("/assets/fonts/RomanDisplay.woff2") format("woff2");
+  font-weight: 400 900;
+  font-stretch: 75% 150%;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RomanText";
+  src: url("/assets/fonts/RomanText.woff2") format("woff2");
+  font-weight: 300 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "RomanMono";
+  src: url("/assets/fonts/RomanMono.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #060607;
+  --bg-2: #0a0a0c;
+  --surface: #0e0f11;
+  --surface-2: #131417;
+  --raise: #191a1e;
+
+  --ink: #f2f3f5;
+  --ink-2: #a9aeb6;
+  --ink-3: #777d86;
+  --ink-4: #4c515a;
+  --ink-5: #33373d;
+
+  --line: rgba(255, 255, 255, 0.07);
+  --line-2: rgba(255, 255, 255, 0.13);
+  --glass: rgba(255, 255, 255, 0.035);
+  --glass-2: rgba(255, 255, 255, 0.02);
+
+  --fill: linear-gradient(180deg, #ffffff 0%, #d2d5d9 100%);
+  --sheen: linear-gradient(180deg, #ffffff 0%, #9aa0a8 100%);
+  --hairline: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.16), transparent);
+
+  --live: #63c08c;
+
+  --r-xs: 12px;
+  --r-sm: 18px;
+  --r-md: 24px;
+  --r-lg: 32px;
+  --r-xl: 42px;
+  --r-2xl: 54px;
+  --r-full: 999px;
+
+  --lift: 0 28px 64px -34px rgba(0, 0, 0, 1);
+  --inset: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  --pad: clamp(20px, 5vw, 60px);
+  --gap: clamp(18px, 2.4vw, 30px);
+  --max: 1240px;
+  --sect: clamp(92px, 12vw, 172px);
+
+  --f-display: "RomanDisplay", "SF Pro Display", "Helvetica Neue", Inter, system-ui, sans-serif;
+  --f-text: "RomanText", "SF Pro Text", Inter, system-ui, -apple-system, sans-serif;
+  --f-mono: "RomanMono", "SF Mono", "JetBrains Mono", ui-monospace, Menlo, monospace;
+
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
+}

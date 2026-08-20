@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="it" data-scroll="top">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; script-src 'self' 'sha256-mvkWqlPa8D0YPyZC6CKmWpzQaFZ5X5dEPqxvHDoqNug='; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; media-src 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07060c">
+<meta name="format-detection" content="telephone=no">
+<title>RomanDev — Junior Developer</title>
+<meta name="description" content="RomanDev, junior developer. Backend Node.js, infrastrutture Docker e database, bot e plugin per community. Progetti, stack e contatti.">
+<meta name="author" content="Roman — RomanDev">
+<meta name="keywords" content="RomanDev, junior developer, Node.js, Docker, MariaDB, Pterodactyl, Discord bot, portfolio">
+<link rel="canonical" href="https://romandev.it/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RomanDev">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://romandev.it/">
+<meta property="og:title" content="RomanDev — Junior Developer">
+<meta property="og:description" content="Backend Node.js, infrastrutture Docker e database, bot e plugin per community.">
+<meta property="og:image" content="https://romandev.it/assets/img/og-cover.jpg">
+<meta property="og:image:secure_url" content="https://romandev.it/assets/img/og-cover.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RomanDev — Junior Developer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RomanDev — Junior Developer">
+<meta name="twitter:description" content="Backend Node.js, infrastrutture Docker e database, bot e plugin per community.">
+<meta name="twitter:image" content="https://romandev.it/assets/img/og-cover.jpg">
+<meta name="twitter:image:alt" content="RomanDev — Junior Developer">
+<meta itemprop="name" content="RomanDev — Junior Developer">
+<meta itemprop="image" content="https://romandev.it/assets/img/og-cover.jpg">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="RomanDev">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="preload" href="/assets/fonts/RomanDisplay.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/RomanText.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/tokens.css">
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/layout.css">
+<link rel="stylesheet" href="/assets/css/components.css">
+<link rel="stylesheet" href="/assets/css/showcase.css">
+<link rel="stylesheet" href="/assets/css/motion.css">
+<link rel="stylesheet" href="/assets/css/responsive.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Roman","alternateName":["RomanDev","Nottinooo"],"url":"https://romandev.it/","email":"mailto:roman@romandev.it","jobTitle":"Junior Developer","image":"https://romandev.it/assets/img/memoji2.png","knowsAbout":["Node.js","JavaScript","Python","C++","Docker","MariaDB","MySQL","Linux","Pterodactyl"]}</script>
+<script type="module" src="/assets/js/main.js"></script>
+</head>
+<body>
+
+<div class="boot" id="boot" data-state="loading">
+  <div class="boot__inner">
+    <div class="boot__markWrap">
+      <span class="boot__ring boot__ring--a" aria-hidden="true"></span>
+      <span class="boot__ring boot__ring--b" aria-hidden="true"></span>
+      <span class="boot__ring boot__ring--c" aria-hidden="true"></span>
+      <img class="boot__mark" src="/assets/img/firma.png" alt="RomanDev" width="380" height="126">
+    </div>
+    <div class="boot__bar"><b id="bootFill"></b></div>
+    <p class="boot__meta">
+      <span class="boot__stageWrap"><span id="bootStage">avvio</span><span class="boot__dots" aria-hidden="true"><i></i><i></i><i></i></span></span>
+      <span id="bootNet">rilevo la rete</span>
+      <span class="boot__pct" id="bootPct">0%</span>
+    </p>
+    <p class="sr" role="progressbar" aria-label="Caricamento" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="bootAria">Caricamento</p>
+  </div>
+</div>
+
+<div class="stage" aria-hidden="true">
+  <canvas class="stage__canvas" id="scene"></canvas>
+  <span class="stage__grid"></span>
+  <span class="stage__glow stage__glow--a"></span>
+  <span class="stage__glow stage__glow--b"></span>
+  <span class="stage__grain"></span>
+</div>
+
+<a class="skip" href="#home">Vai al contenuto</a>
+
+<span class="topline" id="topline" aria-hidden="true"></span>
+
+<header class="nav" id="nav">
+  <nav class="nav__shell" aria-label="Navigazione principale">
+    <a class="nav__brand" href="#home" aria-label="RomanDev, torna in cima">
+      <img class="nav__sign" src="/assets/img/signature-2.png" alt="" width="99" height="24" decoding="async">
+    </a>
+    <ul class="nav__list">
+      <li><a class="nav__link is-active" href="#home" data-nav-link><span class="nav__ic" data-ic3d="home" data-ic-size="17"></span><span>Home</span></a></li>
+      <li><a class="nav__link" href="#stack" data-nav-link><span class="nav__ic" data-ic3d="layers" data-ic-size="17"></span><span>Stack</span></a></li>
+      <li><a class="nav__link" href="#featured" data-nav-link><span class="nav__ic" data-ic3d="spark" data-ic-size="17"></span><span>In evidenza</span></a></li>
+      <li><a class="nav__link" href="#work" data-nav-link><span class="nav__ic" data-ic3d="work" data-ic-size="17"></span><span>Progetti</span></a></li>
+      <li><a class="nav__link" href="#contact" data-nav-link><span class="nav__ic" data-ic3d="talk" data-ic-size="17"></span><span>Contatti</span></a></li>
+    </ul>
+    <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navPanel" aria-label="Apri il menu">
+      <span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<div class="nav__panel" id="navPanel">
+  <a class="nav__panelLink" href="#home"><span class="nav__panelNum">01</span><span>Home</span></a>
+  <a class="nav__panelLink" href="#stack"><span class="nav__panelNum">02</span><span>Stack</span></a>
+  <a class="nav__panelLink" href="#featured"><span class="nav__panelNum">03</span><span>In evidenza</span></a>
+  <a class="nav__panelLink" href="#work"><span class="nav__panelNum">04</span><span>Progetti</span></a>
+  <a class="nav__panelLink" href="#contact"><span class="nav__panelNum">05</span><span>Contatti</span></a>
+</div>
+
+<main class="main">
+
+  <section class="hero" id="home" tabindex="-1">
+    <div class="wrap hero__center" data-reveal>
+      <div class="hero__id">
+        <div class="hero__avatarWrap">
+          <div class="hero__avatar" id="heroAvatar">
+            <img src="/assets/img/memoji2.png" alt="Roman" width="132" height="121" fetchpriority="high" decoding="async">
+            <span class="hero__avatarDot" aria-hidden="true"></span>
+          </div>
+        </div>
+        <h2 class="hero__name"><img src="/assets/img/firma.png" alt="RomanDev" width="640" height="213" decoding="async"></h2>
+      </div>
+
+      <nav class="hero__quick" aria-label="Scorciatoie">
+        <a class="hero__quickBtn hoverable" href="#featured" aria-label="Guarda i progetti"><span data-ic="spark" data-ic-size="20"></span></a>
+        <a class="hero__quickBtn hoverable" href="#contact" aria-label="Parliamone"><span data-ic="talk" data-ic-size="20"></span></a>
+        <a class="hero__quickBtn hoverable" href="https://github.com/Nottinooo" target="_blank" rel="noopener noreferrer external" aria-label="GitHub"><span data-ic="github" data-ic-size="20"></span></a>
+      </nav>
+
+      <a class="hero__arrow hoverable" href="#stack" aria-label="Scorri per continuare">
+        <span data-ic="arrow" data-ic-size="20"></span>
+      </a>
+    </div>
+
+    <div class="strip" aria-hidden="true">
+      <div class="strip__row strip__row--a" id="stripA"></div>
+      <div class="strip__row strip__row--b" id="stripB"></div>
+    </div>
+  </section>
+
+  <section class="section" id="stack" tabindex="-1">
+    <div class="wrap">
+      <header class="head" data-reveal>
+        <p class="kicker"><span data-ic="layers" data-ic-size="15"></span><span>Stack</span></p>
+      </header>
+      <div class="layers" id="stackRoot"></div>
+    </div>
+  </section>
+
+  <section class="show" id="featured" tabindex="-1" data-count="3">
+    <div class="wrap show__intro" data-reveal>
+      <p class="kicker"><span data-ic="spark" data-ic-size="15"></span><span>In evidenza</span></p>
+      <h2 class="head__title">Tre cose costruite bene</h2>
+      <p class="head__text">Scorri: ogni progetto sale, si apre, racconta cosa risolve.</p>
+    </div>
+    <div class="show__track" id="showTrack">
+      <div class="show__stage">
+        <div class="show__panels" id="showPanels"></div>
+        <ol class="show__rail" id="showRail"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="work" tabindex="-1">
+    <div class="wrap">
+      <header class="head head--row" data-reveal>
+        <div>
+          <p class="kicker"><span data-ic="work" data-ic-size="15"></span><span>Archivio</span></p>
+          <h2 class="head__title">Progetti e lavori</h2>
+          <p class="head__text">Tutto quello che ho spedito, filtrabile per tecnologia.</p>
+        </div>
+        <div class="filters" id="workFilters" role="group" aria-label="Filtra i progetti"></div>
+      </header>
+      <div class="cards" id="workRoot"></div>
+      <p class="cards__empty" id="workEmpty" hidden>Nessun progetto con questo tag. Prova con un altro.</p>
+    </div>
+  </section>
+
+  <section class="section section--talk" id="contact" tabindex="-1">
+    <div class="wrap">
+      <div class="talk" data-reveal>
+        <div class="talk__top">
+          <h2 class="talk__title">let's talk</h2>
+          <div class="talk__form">
+            <p class="talk__step"><span>STEP</span> <b id="stepNow">01</b> / <span id="stepAll">04</span></p>
+            <div class="talk__bars" id="stepBars" aria-hidden="true"></div>
+            <div class="field">
+              <label class="sr" for="talkInput" id="talkLabel">Indirizzo email</label>
+              <input class="field__input" id="talkInput" name="email" type="email" inputmode="email" autocomplete="email" spellcheck="false" maxlength="254" placeholder="[ la tua email ]" enterkeyhint="next">
+              <button class="field__go" id="talkNext" type="button" aria-label="Vai allo step successivo"><span data-ic="arrow" data-ic-size="18"></span></button>
+            </div>
+            <input class="pot" id="talkPot" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <p class="field__hint" id="talkHint" role="status" aria-live="polite">Ti rispondo dalla stessa casella, roman@romandev.it.</p>
+          </div>
+        </div>
+
+        <div class="talk__rule">
+          <span class="rule"></span>
+          <span class="sign">
+            <img class="sign__img" src="/assets/img/signature-2.png" alt="Firma di Roman" width="190" height="46" loading="lazy" decoding="async">
+            <em class="sign__soon">soon…</em>
+          </span>
+          <span class="rule"></span>
+        </div>
+
+        <div class="talk__bottom">
+          <ul class="talk__social" id="talkSocial"></ul>
+          <ul class="talk__direct">
+            <li><span data-ic="mail" data-ic-size="17"></span><a href="mailto:roman@romandev.it">roman@romandev.it</a></li>
+            <li><span data-ic="pin" data-ic-size="17"></span><span>Italia · Emilia Romagna</span></li>
+          </ul>
+        </div>
+
+        <p class="tagline talk__tagline"><span class="tagline__dot"></span>Disponibile per nuovi progetti</p>
+
+        <p class="credit">Designed &amp; developed by Roman with <span class="credit__heart" data-ic="heart" data-ic-size="16"></span></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__grid">
+    <div class="foot__brand">
+      <img class="foot__sign" src="/assets/img/signature-2.png" alt="Firma di Roman" width="207" height="50" loading="lazy" decoding="async">
+      <p class="foot__name">RomanDev · <span>Nottinooo</span></p>
+    </div>
+    <ul class="foot__social" id="footSocial"></ul>
+    <ul class="foot__links">
+      <li><a href="/licenza.html">Licenza</a></li>
+      <li><a href="/privacy.html">Privacy</a></li>
+      <li><a href="/cookie.html">Cookie</a></li>
+      <li><button class="foot__btn" type="button" id="consentOpen">Preferenze cookie</button></li>
+    </ul>
+  </div>
+  <div class="wrap foot__base">
+    <p class="foot__copy">© <span id="year">2026</span> Roman — codice riusabile con credito visibile, secondo la <a href="/licenza.html">licenza</a>.</p>
+    <div class="foot__meta">
+      <a class="foot__repo hoverable" href="https://github.com/Nottinooo/RomanDev-Site" target="_blank" rel="noopener noreferrer external" aria-label="Codice sorgente su GitHub">
+        <span data-ic="git" data-ic-size="13"></span>
+        <span>Nottinooo/RomanDev-Site</span>
+      </a>
+      <span class="foot__version">v.1</span>
+      <p class="credit">Designed &amp; developed by Roman with <span class="credit__heart" data-ic="heart" data-ic-size="16"></span></p>
+    </div>
+  </div>
+</footer>
+
+<div class="consent" id="consent" hidden>
+  <div class="consent__card" role="dialog" aria-modal="false" aria-labelledby="consentTitle" aria-describedby="consentText">
+    <button class="consent__x" type="button" id="consentClose" aria-label="Chiudi"><span data-ic="close" data-ic-size="14"></span></button>
+    <div class="consent__head">
+      <span class="consent__ic" data-ic="cookie" data-ic-size="16"></span>
+      <h2 class="consent__title" id="consentTitle">Cookie, ma pochi</h2>
+    </div>
+    <p class="consent__text" id="consentText">Solo memoria locale per le tue scelte e per l'offline. Zero terze parti.</p>
+    <div class="consent__groups" id="consentGroups"></div>
+    <div class="consent__actions">
+      <button class="btn btn--fill" type="button" id="consentAll">Accetta tutto</button>
+      <button class="btn btn--line" type="button" id="consentNone">Solo necessari</button>
+    </div>
+    <p class="consent__links"><a href="/cookie.html">Dettaglio</a> · <a href="/privacy.html">Privacy</a></p>
+  </div>
+</div>
+
+<noscript><p class="noscript">Il sito usa JavaScript per animazioni, icone e lista progetti. I contatti restano raggiungibili: roman@romandev.it</p></noscript>
+
+</body>
+</html>

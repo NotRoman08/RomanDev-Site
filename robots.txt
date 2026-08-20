@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /403.html
+Disallow: /500.html
+Disallow: /offline.html
+
+Sitemap: https://romandev.it/sitemap.xml

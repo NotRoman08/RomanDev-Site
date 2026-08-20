@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="X-Content-Type-Options" content="nosniff">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#07060c">
+<title>Cookie — RomanDev</title>
+<meta name="description" content="Elenco di cosa romandev.it salva sul tuo dispositivo e perché.">
+<link rel="canonical" href="https://romandev.it/cookie.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="RomanDev">
+<meta property="og:url" content="https://romandev.it/cookie.html">
+<meta property="og:title" content="Cookie — RomanDev">
+<meta property="og:description" content="Elenco di cosa romandev.it salva sul tuo dispositivo e perché.">
+<meta property="og:image" content="https://romandev.it/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cookie — RomanDev">
+<meta name="twitter:description" content="Elenco di cosa romandev.it salva sul tuo dispositivo e perché.">
+<meta name="twitter:image" content="https://romandev.it/assets/img/og-cover.jpg">
+<link rel="icon" href="/assets/img/favicon.png" type="image/png">
+<link rel="stylesheet" href="/assets/css/tokens.css">
+<link rel="stylesheet" href="/assets/css/base.css">
+<link rel="stylesheet" href="/assets/css/layout.css">
+<link rel="stylesheet" href="/assets/css/components.css">
+<link rel="stylesheet" href="/assets/css/motion.css">
+<link rel="stylesheet" href="/assets/css/responsive.css">
+<link rel="stylesheet" href="/assets/css/doc.css">
+<script type="module" src="/assets/js/page.js"></script>
+</head>
+<body>
+
+<div class="stage" aria-hidden="true">
+  <span class="stage__blob stage__blob--a"></span>
+  <span class="stage__blob stage__blob--b"></span>
+  <span class="stage__blob stage__blob--c"></span>
+  <span class="stage__veil"></span>
+  <span class="stage__grain"></span>
+</div>
+
+<main class="doc">
+  <div class="wrap">
+    <p class="kicker"><span data-ic="cookie" data-ic-size="15"></span><span>Cookie</span></p>
+    <h1 class="doc__title">Cookie</h1>
+    <p class="doc__meta">Ultimo aggiornamento: agosto 2026</p>
+    <div class="doc__body">
+      <p>Qui trovi l'elenco preciso di cosa viene salvato sul tuo dispositivo. Non ci sono cookie di terze parti né identificatori pubblicitari: solo memoria locale usata dal sito stesso, in localStorage e nella Cache API del browser — non cookie HTTP in senso stretto, ma la sostanza è la stessa e vale la pena spiegarla con lo stesso livello di dettaglio.</p>
+
+      <h2>Stato attuale su questo dispositivo</h2>
+      <p>Letto in diretta dalla tua memoria locale: non è una stima, è esattamente quello che hai scelto finora.</p>
+      <div class="status" id="cookieStatus">
+        <div class="status__item" data-on="1">
+          <p class="status__name"><span class="status__dot"></span>Necessari</p>
+          <p class="status__state">Sempre attivi</p>
+        </div>
+        <div class="status__item" id="statusPreferences" data-on="0">
+          <p class="status__name"><span class="status__dot"></span>Preferenze</p>
+          <p class="status__state" data-state>—</p>
+        </div>
+        <div class="status__item" id="statusStats" data-on="0">
+          <p class="status__name"><span class="status__dot"></span>Statistiche</p>
+          <p class="status__state" data-state>—</p>
+        </div>
+      </div>
+      <button class="btn btn--line hoverable status__action" type="button" id="consentOpen"><span data-ic="cookie" data-ic-size="16"></span><span>Cambia le tue preferenze</span></button>
+
+      <h2>Necessari</h2>
+      <p>Sempre attivi, servono a far funzionare il sito. Non richiedono consenso perché senza non c'è servizio da erogare.</p>
+      <div class="table table--cookies">
+        <div class="table__row table__row--head"><span>Nome</span><span>Tipo</span><span>Durata</span><span>Scopo</span></div>
+        <div class="table__row"><b>romandev.consent.v1</b><span>localStorage</span><span>6 mesi</span><span>Ricorda la scelta fatta su questo banner, così non ricompare a ogni visita.</span></div>
+        <div class="table__row"><b>romandev-v*</b><span>Cache API</span><span>fino al rilascio successivo</span><span>Copia delle pagine gestita dal service worker, per la modalità offline. Il numero cambia a ogni aggiornamento del sito, la cache vecchia viene eliminata in automatico.</span></div>
+      </div>
+
+      <h2>Preferenze</h2>
+      <p>Opzionali. Ricordano scelte di interfaccia come l'ultima sezione visitata o l'animazione ridotta. Se le disattivi, il sito funziona uguale ma riparte sempre dalle impostazioni predefinite a ogni visita.</p>
+
+      <h2>Statistiche</h2>
+      <p>Opzionali e oggi non attive: nessuno script di analytics gira su questo sito. Lo slot esiste per un eventuale conteggio anonimo e aggregato delle visite, senza identificatori individuali. Se in futuro verrà attivato qualcosa, questa tabella lo elencherà per nome prima che parta, e il tuo consenso attuale resterà "disattivo" finché non lo cambi tu.</p>
+
+      <h2>I tuoi diritti</h2>
+      <p>Puoi accettare tutto, rifiutare tutto tranne i necessari, o scegliere categoria per categoria. Puoi cambiare idea in qualsiasi momento con il pulsante <em>Cambia le tue preferenze</em> qui sopra (o dal link <em>Preferenze cookie</em> nel footer della home), senza dover ripetere altre azioni. Cancellando i dati del sito dal browser azzeri ogni scelta salvata e il banner ricompare alla visita successiva.</p>
+
+      <div class="doc__note">Nessuno di questi elementi profila, traccia tra siti diversi o costruisce un identificatore stabile legato a te. Vengono usati soltanto per far comportare bene questo sito, sul tuo dispositivo.</div>
+
+      <a class="btn btn--line hoverable doc__back" href="/"><span data-ic="home" data-ic-size="18"></span><span>Torna alla home</span></a>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__base">
+    <p class="foot__copy">© <span id="year">2026</span> Roman — <a href="/licenza.html">licenza</a> · <a href="/privacy.html">privacy</a> · <a href="/cookie.html">cookie</a></p>
+    <p class="credit">Designed &amp; developed by Roman with <span class="credit__heart" data-ic="heart" data-ic-size="16"></span></p>
+  </div>
+</footer>
+
+<div class="consent" id="consent" hidden>
+  <div class="consent__card" role="dialog" aria-modal="false" aria-labelledby="consentTitle" aria-describedby="consentText">
+    <button class="consent__x" type="button" id="consentClose" aria-label="Chiudi"><span data-ic="close" data-ic-size="14"></span></button>
+    <div class="consent__head">
+      <span class="consent__ic" data-ic="cookie" data-ic-size="16"></span>
+      <h2 class="consent__title" id="consentTitle">Cookie, ma pochi</h2>
+    </div>
+    <p class="consent__text" id="consentText">Solo memoria locale per le tue scelte e per l'offline. Zero terze parti.</p>
+    <div class="consent__groups" id="consentGroups"></div>
+    <div class="consent__actions">
+      <button class="btn btn--fill" type="button" id="consentAll">Accetta tutto</button>
+      <button class="btn btn--line" type="button" id="consentNone">Solo necessari</button>
+    </div>
+    <p class="consent__links"><a href="/cookie.html">Dettaglio</a> · <a href="/privacy.html">Privacy</a></p>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,165 @@
+@media (max-width: 1240px) {
+  .nav__link span:last-child {
+    display: none;
+  }
+
+  .nav__link {
+    padding: 10px 12px 12px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .stack {
+    grid-template-columns: 1fr;
+    gap: clamp(26px, 5vw, 40px);
+  }
+
+  .head--row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .talk__top {
+    flex-direction: column;
+  }
+
+  .talk__form {
+    width: 100%;
+  }
+
+  .foot__grid {
+    grid-template-columns: 1fr;
+    justify-items: start;
+  }
+
+  .foot__base {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+
+  .show__track {
+    height: auto;
+  }
+
+  .show__stage {
+    position: static;
+    height: auto;
+    overflow: visible;
+  }
+
+  .show__panels {
+    height: auto;
+    display: grid;
+    gap: var(--gap);
+  }
+
+  .panel {
+    position: relative;
+    inset: auto;
+    grid-template-columns: 1fr;
+    transform: none;
+  }
+
+  .panel__left,
+  .panel__right {
+    opacity: 1;
+    transform: none;
+  }
+
+  .panel__right {
+    order: -1;
+  }
+
+  .show__rail {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  html {
+    scroll-padding-top: 96px;
+  }
+
+  .nav__list {
+    display: none;
+  }
+
+  .nav__toggle {
+    display: grid;
+  }
+
+  .nav__panel {
+    display: flex;
+  }
+
+  html[data-menu="1"] .nav__toggle span:first-child {
+    transform: translateY(4.5px) rotate(45deg);
+  }
+
+  html[data-menu="1"] .nav__toggle span:last-child {
+    transform: translateY(-4.5px) rotate(-45deg);
+  }
+
+  html[data-nav="hidden"] .nav {
+    transform: none;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .talk {
+    padding: 26px 20px 30px;
+  }
+
+  .talk__bottom {
+    flex-direction: column;
+  }
+
+  .strip__row--b {
+    display: none;
+  }
+}
+
+@media (max-width: 460px) {
+  .panel {
+    padding: 20px;
+  }
+
+  .hero__quick {
+    gap: 10px;
+  }
+}
+
+@media (hover: none) {
+  .card:hover,
+  .btn:hover {
+    transform: none;
+  }
+
+  .srow:hover {
+    padding-left: 10px;
+  }
+}
+
+@media print {
+  .stage,
+  .boot,
+  .nav,
+  .topline,
+  .consent,
+  .talk__form,
+  .strip {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .show__track {
+    height: auto;
+  }
+}
